@@ -1,0 +1,16 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Service One",
+      "status": "active",
+      "description": "A sample classroom project service."
+    },
+    {
+      "id": 2,
+      "name": "Service Two",
+      "status": "active",
+      "description": "Another sample service item."
+    }
+  ]
+}
